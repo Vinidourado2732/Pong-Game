@@ -1,0 +1,115 @@
+body{
+    background: black;
+}
+
+#linha{
+  position: absolute;
+  top: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 1px;
+  height: 100%;
+  background: repeating-linear-gradient(
+    to bottom,
+    #fff 0 3px,
+    #000 3px 6px
+  );
+}
+
+#campo{
+  position: relative;
+  width: 600px;
+  height: 400px;
+  background: black;
+  border: 3px solid white;
+
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%, 25%);
+  box-shadow:
+    0 0 10px rgba(255,255,255,.8),
+    0 0 25px rgba(255,255,255,.5),
+    0 0 60px rgba(255,255,255,.25);
+}
+
+#barra1{
+    position: absolute;
+    height: 65px;
+    width: 5px;
+    top: 167.5px;
+    left: 6.25%;
+    background: whitesmoke;
+    box-shadow:
+    0 0 10px rgba(0, 181, 253, 0.8),
+    0 0 25px rgba(1, 217, 255, 0.5),
+    0 0 60px rgba(0, 195, 255, 0.25);
+    
+}
+
+#barra2{
+    position: absolute;
+    height: 65px;
+    top: 167.5px;
+    width: 5px;
+    left: 93.75%;
+    background: whitesmoke;
+    box-shadow:
+    0 0 10px rgba(253, 0, 0, 0.8),
+    0 0 25px rgba(253, 0, 0, 0.5),
+    0 0 60px rgba(252, 2, 2, 0.25);
+    
+}
+
+#bola{
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    height: 20px;
+    width: 20px;
+    background: whitesmoke;
+    box-shadow:
+    0 0 10px rgba(152, 0, 253, 0.8),
+    0 0 25px rgba(153, 1, 255, 0.5),
+    0 0 60px rgba(153, 0, 255, 0.25);
+    border-radius: 20px;
+    transform: translate(-50%, -50%);
+}
+
+#iniciar{
+  position: absolute;
+  top: -40px;
+  left: 50%;
+  width: 65px;
+  height: 30px;
+  background: green;
+  color: yellow;
+  font-size: 20px;
+  border: 2px orange solid;
+  cursor: pointer;
+  transform: translateX(-50%);
+}
+
+#iniciar:hover{
+  box-shadow: 
+  0 0 10px rgba(253, 135, 0, 0.8),
+  0 0 25px rgba(253, 135, 0, 0.5),
+  0 0 60px rgba(253, 135, 0, 0.25);
+}
+
+#pont1{
+  position: absolute;
+  top: 50%;
+  left: -25%;
+  color: black;
+  font-size: 120px;
+  transform: translateY(-50%);
+}
+
+#pont2{
+  position: absolute;
+  top: 50%;
+  left: 112.5%;
+  color: black;
+  font-size: 120px;
+  transform: translateY(-50%);
+}
